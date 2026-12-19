@@ -87,20 +87,23 @@ $ focus       # Backend Engineering · Systems · Open Source · Competitive Pro
 
 <details>
 <summary><b>More projects</b></summary>
+
 <br/>
 
-- **MailMerge.in** — Email automation platform *(private)*
-- **ReviewLite** — Agentic AI code reviewer *(private)*
-- **WASM vs JS Benchmark** — C++ · WebAssembly · [Live](https://wasm-vs-js-project.vercel.app) · [Repo](https://github.com/suvam-dev/KOSS_WA_Task)
-- **VCF Converter** — TypeScript · CSS · [Live](https://convert-to-vcf.vercel.app) · [Repo](https://github.com/suvam-dev/vcf-converter)
-- **NSSC 2026** — TypeScript · Web · [Live](https://nssc-by-suvam.vercel.app) · [Repo](https://github.com/suvam-dev/nssc2026)
-- **GenAI Prompt Enhancer** — [Live](https://promptenhancer-opal.vercel.app) · [Repo](https://github.com/suvam-dev/Prompt_Enhancer)
-- **IRCTC Redesign** — [Live](https://irctc-redesign-eight.vercel.app) · [Repo](https://github.com/suvam-dev/IRCTC_Redesign)
-- **LBS Hall Data System** — [Live](https://lbsgcdata.vercel.app) · [Repo](https://github.com/suvam-dev/lbsgcdata)
-- **SBC** — [Live](https://sbc-xi.vercel.app) · [Repo](https://github.com/suvam-dev/SBC)
-- **Zth Landing Page** — [Repo](https://github.com/suvam-dev/zth-website)
-- **Complete Platform** — [Repo](https://github.com/suvam-dev/complete-platform)
-- **MetaKGP Wiki** *(fork)* — [Live](https://wiki.metakgp.org) · [Repo](https://github.com/suvam-dev/metakgp-wiki)
+| Project | Stack | Status | Links |
+|:---|:---|:---|:---|
+| **MailMerge.in** | Email automation platform | `Private` | — |
+| **ReviewLite** | Agentic AI code reviewer | `Private` | — |
+| **WASM vs JS Benchmark** | `C++` `WebAssembly` | `Live` | [Live](https://wasm-vs-js-project.vercel.app) · [Repo](https://github.com/suvam-dev/KOSS_WA_Task) |
+| **VCF Converter** | `TypeScript` `CSS` | `Live` | [Live](https://convert-to-vcf.vercel.app) · [Repo](https://github.com/suvam-dev/vcf-converter) |
+| **NSSC 2026** | `TypeScript` `CSS` | `Live` | [Live](https://nssc-by-suvam.vercel.app) · [Repo](https://github.com/suvam-dev/nssc2026) |
+| **GenAI Prompt Enhancer** | `CSS` `JavaScript` `HTML` | `Live` | [Live](https://promptenhancer-opal.vercel.app) · [Repo](https://github.com/suvam-dev/Prompt_Enhancer) |
+| **IRCTC Redesign** | `JavaScript` `HTML` `CSS` | `Live` | [Live](https://irctc-redesign-eight.vercel.app) · [Repo](https://github.com/suvam-dev/IRCTC_Redesign) |
+| **LBS Hall Data System** | `JavaScript` `CSS` `Python` | `Live` | [Live](https://lbsgcdata.vercel.app) · [Repo](https://github.com/suvam-dev/lbsgcdata) |
+| **SBC** | `TypeScript` `CSS` `JavaScript` | `Live` | [Live](https://sbc-xi.vercel.app) · [Repo](https://github.com/suvam-dev/SBC) |
+| **Zth Landing Page** | `TypeScript` `CSS` `JavaScript` | `Public` | [Repo](https://github.com/suvam-dev/zth-website) |
+| **Complete Platform** | `TypeScript` `JavaScript` `CSS` | `Public` | [Repo](https://github.com/suvam-dev/complete-platform) |
+| **MetaKGP Wiki** | `Python` `Shell` `PHP` | `Fork` | [Live](https://wiki.metakgp.org) · [Repo](https://github.com/suvam-dev/metakgp-wiki) |
 
 </details>
 
