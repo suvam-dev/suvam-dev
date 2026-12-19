@@ -89,19 +89,9 @@ $ focus       # Backend Engineering · Systems · Open Source · Competitive Pro
 <a href="https://github.com/suvam-dev/border-ai"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=border-ai&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=10" width="49%" alt="border-ai" /></a>
 <a href="https://github.com/suvam-dev/QR-Generator"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=QR-Generator&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=10" width="49%" alt="QR-Generator" /></a>
 
-<br/><br/>
-
-| Project | Stack | Links |
-|:---|:---|:---|
-| **Campus Connect** | Next.js 16 · TypeScript · Clerk · MongoDB | [Live](https://campus-connect-iitkgp.vercel.app) · [Repo](https://github.com/suvam-dev/campus-connect) |
-| **Empresario Judging Portal** | TypeScript · Evaluation Platform | [Live](https://juding-portal.vercel.app) · [Repo](https://github.com/suvam-dev/judging-portal) |
-| **Border AI (SIH 2026)** | Python · Video Analytics · AI | [Repo](https://github.com/suvam-dev/border-ai) |
-| **WASM vs JS Benchmark** | C++ · WebAssembly · JS | [Live](https://wasm-vs-js-project.vercel.app) · [Repo](https://github.com/suvam-dev/KOSS_WA_Task) |
-| **VCF Converter** | TypeScript · CSS | [Live](https://convert-to-vcf.vercel.app) · [Repo](https://github.com/suvam-dev/vcf-converter) |
-| **QR Generator** | Next.js · TypeScript | [Live](https://code-generator-qr.vercel.app) · [Repo](https://github.com/suvam-dev/QR-Generator) |
-| **NSSC 2026** | TypeScript · Web | [Live](https://nssc-by-suvam.vercel.app) · [Repo](https://github.com/suvam-dev/nssc2026) |
-
 </div>
+
+<br/>
 
 <details>
 <summary><b>More projects</b></summary>
@@ -109,6 +99,9 @@ $ focus       # Backend Engineering · Systems · Open Source · Competitive Pro
 
 - **MailMerge.in** — Email automation platform *(private)*
 - **ReviewLite** — Agentic AI code reviewer *(private)*
+- **WASM vs JS Benchmark** — C++ · WebAssembly · [Live](https://wasm-vs-js-project.vercel.app) · [Repo](https://github.com/suvam-dev/KOSS_WA_Task)
+- **VCF Converter** — TypeScript · CSS · [Live](https://convert-to-vcf.vercel.app) · [Repo](https://github.com/suvam-dev/vcf-converter)
+- **NSSC 2026** — TypeScript · Web · [Live](https://nssc-by-suvam.vercel.app) · [Repo](https://github.com/suvam-dev/nssc2026)
 - **GenAI Prompt Enhancer** — [Live](https://promptenhancer-opal.vercel.app) · [Repo](https://github.com/suvam-dev/Prompt_Enhancer)
 - **IRCTC Redesign** — [Live](https://irctc-redesign-eight.vercel.app) · [Repo](https://github.com/suvam-dev/IRCTC_Redesign)
 - **LBS Hall Data System** — [Live](https://lbsgcdata.vercel.app) · [Repo](https://github.com/suvam-dev/lbsgcdata)
