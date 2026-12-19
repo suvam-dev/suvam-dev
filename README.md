@@ -40,15 +40,13 @@ $ focus       # Backend Engineering · Systems · Open Source · Competitive Pro
 
 ### <img src="https://cdn.simpleicons.org/github/38BDF8" width="16" height="16" alt="GitHub" /> Overview
 
-<!-- Full-width Bento Grid: widths matched to SVG aspect ratios (55/44 and 65/34) -->
-<img src="https://github-stats-extended.vercel.app/api?username=suvam-dev&show_icons=true&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=6&hide_border=false&include_all_commits=true&count_private=true" width="55%" alt="GitHub Stats" />
 <!-- ML_EXOPLANETS is archived; remove the other repos from exclude_repo once GitHub Linguist finishes re-indexing their .gitattributes -->
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=suvam-dev&layout=compact&card_width=360&bg_color=0B0D10&title_color=E6EDF3&text_color=8B949E&border_color=21262D&border_radius=6&langs_count=8&exclude_repo=ML_EXOPLANETS,ai-driven-parking-solution,Empresario-Homepage,IIT_HackBio,Churn_Zero_IITKGP,House_Price_Prediction,Bengali-Digit-Recognition" width="44%" alt="Most Used Languages" />
+<!-- Bento Grid: 54/43 (97%) and 64/33 (97%) match SVG aspect ratios without overflowing -->
+<img src="https://github-stats-extended.vercel.app/api?username=suvam-dev&show_icons=true&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=6&hide_border=false&include_all_commits=true&count_private=true" width="54%" alt="GitHub Stats" />&nbsp;<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=suvam-dev&layout=compact&card_width=360&bg_color=0B0D10&title_color=E6EDF3&text_color=8B949E&border_color=21262D&border_radius=6&langs_count=8&exclude_repo=ML_EXOPLANETS,ai-driven-parking-solution,Empresario-Homepage,IIT_HackBio,Churn_Zero_IITKGP,House_Price_Prediction,Bengali-Digit-Recognition" width="43%" alt="Most Used Languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=suvam-dev&background=0B0D10&border=21262D&ring=38BDF8&fire=38BDF8&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=38BDF8&sideLabels=8B949E&dates=8B949E&stroke=21262D&border_radius=6" width="65%" alt="Contribution Streak" />
-<a href="https://codeforces.com/profile/SUVAM1061"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=SUVAM1061&bg_color=0B0D10&title_color=E6EDF3&text_color=8B949E&icon_color=38BDF8&border_color=21262D" width="34%" alt="Codeforces Stats" /></a>
+<img src="https://streak-stats.demolab.com?user=suvam-dev&background=0B0D10&border=21262D&ring=38BDF8&fire=38BDF8&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=38BDF8&sideLabels=8B949E&dates=8B949E&stroke=21262D&border_radius=6" width="64%" alt="Contribution Streak" />&nbsp;<a href="https://codeforces.com/profile/SUVAM1061"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=SUVAM1061&bg_color=0B0D10&title_color=E6EDF3&text_color=8B949E&icon_color=38BDF8&border_color=21262D" width="33%" alt="Codeforces Stats" /></a>
 
 
 </div>
@@ -70,7 +68,7 @@ $ focus       # Backend Engineering · Systems · Open Source · Competitive Pro
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suvam-dev/suvam-dev/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suvam-dev/suvam-dev/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/suvam-dev/suvam-dev/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/suvam-dev/suvam-dev/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
 </div>
@@ -81,13 +79,11 @@ $ focus       # Backend Engineering · Systems · Open Source · Competitive Pro
 
 ### Selected Work
 
-<a href="https://github.com/suvam-dev/campus-connect"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=campus-connect&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=6" width="49%" alt="campus-connect" /></a>
-<a href="https://github.com/suvam-dev/judging-portal"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=judging-portal&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=6" width="49%" alt="judging-portal" /></a>
+<a href="https://github.com/suvam-dev/campus-connect"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=campus-connect&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=6" width="48%" alt="campus-connect" /></a>&nbsp;<a href="https://github.com/suvam-dev/judging-portal"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=judging-portal&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=6" width="48%" alt="judging-portal" /></a>
 
 <br/>
 
-<a href="https://github.com/suvam-dev/border-ai"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=border-ai&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=6" width="49%" alt="border-ai" /></a>
-<a href="https://github.com/suvam-dev/QR-Generator"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=QR-Generator&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=6" width="49%" alt="QR-Generator" /></a>
+<a href="https://github.com/suvam-dev/border-ai"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=border-ai&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=6" width="48%" alt="border-ai" /></a>&nbsp;<a href="https://github.com/suvam-dev/QR-Generator"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=QR-Generator&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=6" width="48%" alt="QR-Generator" /></a>
 
 </div>
 
