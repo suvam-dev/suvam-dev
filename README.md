@@ -125,7 +125,7 @@
 
 ### ⬈ Contribution Activity
 
-[![Suvam's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=suvam-dev&bg_color=050510&color=00f0ff&line=00f0ff&point=ffffff&area=true&area_color=00f0ff&border_color=00f0ff&title_color=00f0ff&radius=12&custom_title=Suvam%27s%20Contribution%20Graph)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+[![Suvam's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=suvam-dev&bg_color=050510&color=00f0ff&line=00f0ff&point=ffffff&area=true&area_color=00f0ff&border_color=00f0ff&title_color=00f0ff&radius=12&custom_title=Suvam%27s%20Contribution%20Graph)](https://github.com/Ashutosh00710/github-readme-activity-graph)
 
 </div>
 
