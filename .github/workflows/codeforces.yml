@@ -17,13 +17,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Generate Codeforces SVG
+      - name: Generate Codeforces SVGs
         run: python3 scripts/update_codeforces_card.py
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add assets/codeforces-card.svg
-          if git commit -m "chore: update Codeforces stats card"; then
+          git add assets/codeforces-card.svg assets/codeforces-card-light.svg
+          if git commit -m "chore: update Codeforces stats cards"; then
             git push
           fi
