@@ -51,9 +51,6 @@ $ focus       # Backend Engineering · Systems · Open Source · Competitive Pro
 &nbsp;
 <a href="https://codeforces.com/profile/SUVAM1061"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=SUVAM1061&bg_color=0B0D10&title_color=E6EDF3&text_color=8B949E&icon_color=38BDF8&border_color=21262D" height="168" alt="Codeforces Stats" /></a>
 
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=suvam-dev&theme=transparent&bg_color=0B0D10&title_color=E6EDF3&text_color=8B949E&icon_color=38BDF8&border_color=21262D&line_color=38BDF8&color=38BDF8" width="680" alt="Profile Summary" />
 
 </div>
 
