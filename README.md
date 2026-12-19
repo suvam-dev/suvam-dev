@@ -40,16 +40,15 @@ $ focus       # Backend Engineering · Systems · Open Source · Competitive Pro
 
 ### <img src="https://cdn.simpleicons.org/github/38BDF8" width="16" height="16" alt="GitHub" /> Overview
 
-<img src="https://github-stats-extended.vercel.app/api?username=suvam-dev&show_icons=true&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=10&hide_border=false&include_all_commits=true&count_private=true" height="168" alt="GitHub Stats" />
-&nbsp;
+<!-- Full-width Bento Grid: widths matched to SVG aspect ratios (55/44 and 65/34) -->
+<img src="https://github-stats-extended.vercel.app/api?username=suvam-dev&show_icons=true&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=10&hide_border=false&include_all_commits=true&count_private=true" width="55%" alt="GitHub Stats" />
 <!-- ML_EXOPLANETS is archived; remove the other repos from exclude_repo once GitHub Linguist finishes re-indexing their .gitattributes -->
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=suvam-dev&layout=compact&bg_color=0B0D10&title_color=E6EDF3&text_color=8B949E&border_color=21262D&border_radius=10&langs_count=8&exclude_repo=ML_EXOPLANETS,ai-driven-parking-solution,Empresario-Homepage,IIT_HackBio,Churn_Zero_IITKGP,House_Price_Prediction,Bengali-Digit-Recognition" height="168" alt="Most Used Languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=suvam-dev&layout=compact&card_width=360&bg_color=0B0D10&title_color=E6EDF3&text_color=8B949E&border_color=21262D&border_radius=10&langs_count=8&exclude_repo=ML_EXOPLANETS,ai-driven-parking-solution,Empresario-Homepage,IIT_HackBio,Churn_Zero_IITKGP,House_Price_Prediction,Bengali-Digit-Recognition" width="44%" alt="Most Used Languages" />
 
-<br/><br/>
+<br/>
 
-<img src="https://streak-stats.demolab.com?user=suvam-dev&background=0B0D10&border=21262D&ring=38BDF8&fire=38BDF8&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=38BDF8&sideLabels=8B949E&dates=8B949E&stroke=21262D&border_radius=10" height="168" alt="Contribution Streak" />
-&nbsp;
-<a href="https://codeforces.com/profile/SUVAM1061"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=SUVAM1061&bg_color=0B0D10&title_color=E6EDF3&text_color=8B949E&icon_color=38BDF8&border_color=21262D" height="168" alt="Codeforces Stats" /></a>
+<img src="https://streak-stats.demolab.com?user=suvam-dev&background=0B0D10&border=21262D&ring=38BDF8&fire=38BDF8&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=38BDF8&sideLabels=8B949E&dates=8B949E&stroke=21262D&border_radius=10" width="65%" alt="Contribution Streak" />
+<a href="https://codeforces.com/profile/SUVAM1061"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=SUVAM1061&bg_color=0B0D10&title_color=E6EDF3&text_color=8B949E&icon_color=38BDF8&border_color=21262D" width="34%" alt="Codeforces Stats" /></a>
 
 
 </div>
@@ -82,15 +81,13 @@ $ focus       # Backend Engineering · Systems · Open Source · Competitive Pro
 
 ### Selected Work
 
-<a href="https://github.com/suvam-dev/campus-connect"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=campus-connect&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=10" alt="campus-connect" /></a>
-&nbsp;
-<a href="https://github.com/suvam-dev/judging-portal"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=judging-portal&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=10" alt="judging-portal" /></a>
+<a href="https://github.com/suvam-dev/campus-connect"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=campus-connect&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=10" width="49%" alt="campus-connect" /></a>
+<a href="https://github.com/suvam-dev/judging-portal"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=judging-portal&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=10" width="49%" alt="judging-portal" /></a>
 
 <br/>
 
-<a href="https://github.com/suvam-dev/border-ai"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=border-ai&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=10" alt="border-ai" /></a>
-&nbsp;
-<a href="https://github.com/suvam-dev/KOSS_WA_Task"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=KOSS_WA_Task&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=10" alt="KOSS_WA_Task" /></a>
+<a href="https://github.com/suvam-dev/border-ai"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=border-ai&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=10" width="49%" alt="border-ai" /></a>
+<a href="https://github.com/suvam-dev/QR-Generator"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=QR-Generator&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=10" width="49%" alt="QR-Generator" /></a>
 
 <br/><br/>
 
