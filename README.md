@@ -146,8 +146,6 @@
   <img alt="github-snake" src="https://raw.githubusercontent.com/suvam-dev/suvam-dev/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
-> Set up the snake via → [Platane/snk](https://github.com/Platane/snk)
-
 </div>
 
 ---
