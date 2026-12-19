@@ -83,7 +83,7 @@ $ focus       # Backend Engineering · Systems · Open Source · Competitive Pro
 
 <br/>
 
-<a href="https://github.com/suvam-dev/border-ai"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=border-ai&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=6" width="48%" alt="border-ai" /></a>&nbsp;<a href="https://github.com/suvam-dev/QR-Generator"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=QR-Generator&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=6" width="48%" alt="QR-Generator" /></a>
+<a href="https://github.com/suvam-dev/border-ai"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=border-ai&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=6&v=2" width="48%" alt="border-ai" /></a>&nbsp;<a href="https://github.com/suvam-dev/QR-Generator"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=QR-Generator&bg_color=0B0D10&title_color=E6EDF3&icon_color=38BDF8&text_color=8B949E&border_color=21262D&border_radius=6" width="48%" alt="QR-Generator" /></a>
 
 </div>
 
