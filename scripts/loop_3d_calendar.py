@@ -11,9 +11,8 @@ TARGETS = [
     "profile-3d-contrib/profile-customize-light.svg",
 ]
 
-# Match animateTransform (translate) and animate (height) on 3D bars
 BAR_ANIM_RE = re.compile(
-    r'(<(?:animateTransform|animate)[^>]*?'
+    r'(<(?:animateTransform|animate)\b[^>]*?'
     r'attributeName="(?:transform|height)"[^>]*?'
     r'values="([^";]+);([^";]+)"[^>]*?)'
     r'dur="3s"\s+repeatCount="1"'
