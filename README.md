@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=300&text=Suvam%20Ghosh&fontSize=85&color=0:050510,50:001a2e,100:00f0ff&fontColor=00f0ff&stroke=00f0ff&strokeWidth=1.5&animation=fadeIn&desc=Full%20Stack%20%7C%20IIT%20Kharagpur%20%7C%20Systems%20Engineer&descSize=18&descAlignY=74&descAlign=50&descColor=c9d1d9" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&text=Suvam%20Ghosh&fontSize=80&color=0:050510,50:001a2e,100:00f0ff&fontColor=00f0ff&stroke=00f0ff&strokeWidth=1.5&animation=fadeIn&desc=Full%20Stack%20%C2%B7%20Agentic%20AI%20%C2%B7%20IIT%20Kharagpur&descSize=18&descAlignY=74&descAlign=50&descColor=c9d1d9" width="100%" />
 
 </div>
 
@@ -14,24 +14,19 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00F0FF&background=00000000&center=true&vCenter=true&multiline=false&width=650&height=50&lines=%3E+Initializing+portfolio...+%E2%9C%93;%3E+React+%7C+TypeScript+%7C+WebAssembly+%7C+Docker;%3E+Systems+Thinker.+Precision+Engineer.;%3E+IIT+Kharagpur+%7C+Manufacturing+%26+Computation;%3E+ping+suvam-dev+--+open+to+collabs)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=1000&color=00F0FF&background=00000000&center=true&vCenter=true&multiline=false&width=680&height=48&lines=Suvam+Ghosh+%7C+IIT+Kharagpur;Building+Agentic+AI+Systems;Full+Stack+%7C+TypeScript+%7C+Next.js+%7C+FastAPI;Competitive+Programmer+%C2%B7+Open+Source;ping+suvam-dev+--+open+to+collabs)](https://git.io/typing-svg)
 
 </div>
 
----
-
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                        BADGE ROW                                      -->
+<!--                        PROFILE BADGES                                 -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit-00f0ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=050510)](https://suvam-dev.me)
-[![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite_7-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com)
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-suvam--dev.me-00f0ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=050510)](https://suvam-dev.me)
+[![GitHub](https://img.shields.io/badge/GitHub-suvam--dev-00f0ff?style=for-the-badge&logo=github&logoColor=white&labelColor=050510)](https://github.com/suvam-dev)
+[![Codeforces](https://img.shields.io/badge/Codeforces-SUVAM1061-00f0ff?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=050510)](https://codeforces.com/profile/SUVAM1061)
 ![Profile Views](https://komarev.com/ghpvc/?username=suvam-dev&color=00f0ff&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
@@ -39,66 +34,42 @@
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                  ASCII ART — TERMINAL BOOT SEQUENCE                   -->
+<!--                     TERMINAL INTRODUCTION                             -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
-```
-╔══════════════════════════════════════════════════════════════════════════╗
-║                                                                          ║
-║   ░██████╗ ██╗   ██╗██╗   ██╗ █████╗ ███╗   ███╗                         ║
-║   ██╔════╝ ██║   ██║██║   ██║██╔══██╗████╗ ████║                         ║
-║   ╚█████╗  ██║   ██║██║   ██║███████║██╔████╔██║                         ║
-║    ╚═══██╗ ██║   ██║╚██╗ ██╔╝██╔══██║██║╚██╔╝██║                         ║
-║   ██████╔╝ ╚██████╔╝ ╚████╔╝ ██║  ██║██║ ╚═╝ ██║                         ║
-║   ╚═════╝   ╚═════╝   ╚═══╝  ╚═╝  ╚═╝╚═╝     ╚═╝                         ║
-║                                                                          ║
-║    ██████╗ ██╗  ██╗ ██████╗ ███████╗██╗  ██╗                             ║
-║   ██╔════╝ ██║  ██║██╔═══██╗██╔════╝██║  ██║                             ║
-║   ██║  ███╗███████║██║   ██║███████╗███████║                             ║
-║   ██║   ██║██╔══██║██║   ██║╚════██║██╔══██║                             ║
-║   ╚██████╔╝██║  ██║╚██████╔╝███████║██║  ██║                             ║
-║    ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝                             ║
-║                                                                          ║
-║   [ BOOT ]  IIT Kharagpur · Full-Stack · 2025 .......................... ║
-║   [ SYS  ]  React 19 · TypeScript · Vite 7 · Tailwind v4 ............... ║
-║   [ NET  ]  github.com/suvam-dev · Vercel CD ........................... ║
-║   [ STAT ]  All systems operational ✓ .................................. ║
-║                                                                          ║
-╚══════════════════════════════════════════════════════════════════════════╝
+```bash
+$ whoami
+> Suvam Ghosh
+
+$ education
+> IIT Kharagpur | B.Tech 2029 (Manufacturing Science & Engineering)
+
+$ currently_building
+> MailMerge.in — Email automation platform
+> Agentic AI Systems & Full-Stack Web Apps
+
+$ interests
+> Backend Engineering · Agentic AI · Systems · Open Source · Competitive Programming
 ```
 
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                         SKILL ICONS                                   -->
+<!--                         TECH STACK                                    -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
 ### ✦ Tech Stack
 
-[![Skills](https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite,python,cpp,docker,git,linux,vercel,wasm&theme=dark&perline=7)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=cpp,python,ts,js,react,nextjs,nodejs,fastapi,tailwind,vite,mongodb,postgres,docker,git,linux,wasm&theme=dark&perline=8)](https://skillicons.dev)
 
 </div>
 
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                      GITHUB TROPHIES 🏆                               -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-### ✧ GitHub Trophies
-
-[![trophy](https://trophygithubreadmelang.cybee.dpdns.org/?username=suvam-dev&theme=tokyonight&column=4&margin-w=10&margin-h=10&no-bg=true&no-frame=false)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                       GITHUB STATS                                    -->
+<!--                    GITHUB & CODEFORCES STATS                          -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
@@ -113,6 +84,38 @@
 <br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=suvam-dev&theme=tokyonight&background=050510&border=00f0ff&ring=00f0ff&fire=ff6b6b&currStreakNum=00f0ff&sideNums=c9d1d9&currStreakLabel=00f0ff&sideLabels=c9d1d9&dates=888888&border_radius=12" height="170" />
+&nbsp;&nbsp;
+<a href="https://codeforces.com/profile/SUVAM1061"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=SUVAM1061&bg_color=050510&title_color=00f0ff&text_color=c9d1d9&icon_color=00f0ff&border_color=00f0ff&theme=tokyonight" height="170" alt="Codeforces Stats" /></a>
+
+</div>
+
+---
+
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                      PROFILE SUMMARY CARDS                            -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+
+### ◈ Profile Summary
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=suvam-dev&theme=tokyonight" height="180" alt="Profile Details" />
+&nbsp;&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=suvam-dev&theme=tokyonight&utcOffset=5.5" height="180" alt="Productive Time (IST)" />
+
+</div>
+
+---
+
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                      GITHUB TROPHIES                                  -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+
+### ✧ GitHub Trophies
+
+[![trophy](https://trophygithubreadmelang.cybee.dpdns.org/?username=suvam-dev&theme=tokyonight&column=4&margin-w=10&margin-h=10&no-bg=true&no-frame=false)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -133,7 +136,7 @@
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                    CONTRIBUTION SNAKE GAME 🐍                         -->
+<!--                    CONTRIBUTION SNAKE GRAPH                           -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
@@ -151,61 +154,55 @@
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                        ABOUT ME                                       -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
-## ⚑ About
-
-I'm an undergraduate at **IIT Kharagpur**, studying Manufacturing Science & Engineering. I'm passionate about full-stack development, systems engineering, and building scalable software.
-
-```
-  ╔═════════════════════════════════════════════════════╗
-  ║                                                     ║
-  ║   ⬡  IIT Kharagpur — Manufacturing Sci & Eng        ║
-  ║   ⬡  Full-Stack · Systems · AI/ML Tooling           ║
-  ║   ⬡  Web · WASM · Docker · Prompt Engineering       ║
-  ║   ⬡  DSA · Algorithms · Scalable Architecture       ║
-  ║   ⬡  Always building. Always learning.              ║
-  ║                                                     ║
-  ╚═════════════════════════════════════════════════════╝
-```
-
----
-
-
-
-<div align="center">
-
-**→ [portfolio-react-chvbx9jo9-suvam-devs-projects.vercel.app](https://portfolio-react-chvbx9jo9-suvam-devs-projects.vercel.app) ←**
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                        FEATURED PROJECTS                              -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
+<div align="center">
+
 ## ⌘ Featured Projects
 
-<div align="center">
+<a href="https://github.com/suvam-dev/campus-connect"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=campus-connect&theme=tokyonight&bg_color=050510&title_color=00f0ff&icon_color=00f0ff&text_color=c9d1d9&border_color=00f0ff&border_radius=12" alt="campus-connect" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com/suvam-dev/judging-portal"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=judging-portal&theme=tokyonight&bg_color=050510&title_color=00f0ff&icon_color=00f0ff&text_color=c9d1d9&border_color=00f0ff&border_radius=12" alt="judging-portal" /></a>
+
+<br/>
+
+<a href="https://github.com/suvam-dev/border-ai"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=border-ai&theme=tokyonight&bg_color=050510&title_color=00f0ff&icon_color=00f0ff&text_color=c9d1d9&border_color=00f0ff&border_radius=12" alt="border-ai" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com/suvam-dev/KOSS_WA_Task"><img src="https://github-stats-extended.vercel.app/api/pin/?username=suvam-dev&repo=KOSS_WA_Task&theme=tokyonight&bg_color=050510&title_color=00f0ff&icon_color=00f0ff&text_color=c9d1d9&border_color=00f0ff&border_radius=12" alt="KOSS_WA_Task" /></a>
+
+<br/><br/>
 
 | ❖ Project | ⌥ Stack | ⚲ Links |
 |:---|:---|:---|
-| **Zth Landing Page** | TypeScript · 3D Rendering | [GitHub](https://github.com/suvam-dev/zth-website) |
-| **IRCTC Redesign** | HTML · CSS · JS | [🌐 Live](https://irctc-redesign-eight.vercel.app) · [GitHub](https://github.com/suvam-dev/IRCTC_Redesign) |
-| **GenAI Prompt Enhancer** | LLM · Prompt Engineering | [🌐 Live](https://promptenhancer-opal.vercel.app) · [GitHub](https://github.com/suvam-dev/Prompt_Enhancer) |
-| **WASM vs JS Benchmark** | C++ · WebAssembly · JS | [🌐 Live](https://wasm-vs-js-project.vercel.app) · [GitHub](https://github.com/suvam-dev/KOSS_WA_Task) |
-| **Complete Platform** | TypeScript · Docker | [GitHub](https://github.com/suvam-dev/complete-platform) |
-| **MetaKGP Wiki** | Python · PHP · Docker | [🌐 Live](https://wiki.metakgp.org) · [GitHub](https://github.com/suvam-dev/metakgp-wiki) |
-| **VCF Converter** | Python · JS | [GitHub](https://github.com/suvam-dev/vcf-converter) |
-| **LBS Hall Data System** | Python · JS · CSS | [🌐 Live](https://lbsgcdata.vercel.app) · [GitHub](https://github.com/suvam-dev/lbsgcdata) |
+| **Campus Connect** | Next.js 16 · TypeScript · Clerk · MongoDB | [Live](https://campus-connect-iitkgp.vercel.app) · [GitHub](https://github.com/suvam-dev/campus-connect) |
+| **Empresario Judging Portal** | TypeScript · Evaluation Platform | [Live](https://juding-portal.vercel.app) · [GitHub](https://github.com/suvam-dev/judging-portal) |
+| **Border AI (SIH 2026)** | Python · Video Analytics · AI | [GitHub](https://github.com/suvam-dev/border-ai) |
+| **WASM vs JS Benchmark** | C++ · WebAssembly · JS | [Live](https://wasm-vs-js-project.vercel.app) · [GitHub](https://github.com/suvam-dev/KOSS_WA_Task) |
+| **VCF Converter** | TypeScript · CSS | [Live](https://convert-to-vcf.vercel.app) · [GitHub](https://github.com/suvam-dev/vcf-converter) |
+| **QR Generator** | Next.js · TypeScript | [Live](https://code-generator-qr.vercel.app) · [GitHub](https://github.com/suvam-dev/QR-Generator) |
+| **NSSC 2026** | TypeScript · Web | [Live](https://nssc-by-suvam.vercel.app) · [GitHub](https://github.com/suvam-dev/nssc2026) |
+| **GenAI Prompt Enhancer** | LLM · Prompt Engineering | [Live](https://promptenhancer-opal.vercel.app) · [GitHub](https://github.com/suvam-dev/Prompt_Enhancer) |
+| **IRCTC Redesign** | HTML · CSS · JS | [Live](https://irctc-redesign-eight.vercel.app) · [GitHub](https://github.com/suvam-dev/IRCTC_Redesign) |
+| **LBS Hall Data System** | Python · JS · CSS | [Live](https://lbsgcdata.vercel.app) · [GitHub](https://github.com/suvam-dev/lbsgcdata) |
 
 </div>
 
+<details>
+<summary><b>▸ More projects & highlights</b></summary>
+<br/>
+
+- **MailMerge.in** — Email automation platform *(private repo)*
+- **ReviewLite** — Agentic AI code reviewer *(private repo)*
+- **SBC** — [Live](https://sbc-xi.vercel.app) · [GitHub](https://github.com/suvam-dev/SBC)
+- **Zth Landing Page** — TypeScript · 3D Rendering · [GitHub](https://github.com/suvam-dev/zth-website)
+- **Complete Platform** — TypeScript · Docker · [GitHub](https://github.com/suvam-dev/complete-platform)
+- **MetaKGP Wiki** *(fork)* — [Live](https://wiki.metakgp.org) · [GitHub](https://github.com/suvam-dev/metakgp-wiki)
+
+</details>
+
 ---
 
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                      ANIMATED FOOTER BANNER                           -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
@@ -214,7 +211,7 @@ I'm an undergraduate at **IIT Kharagpur**, studying Manufacturing Science & Engi
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050510,100:00f0ff&height=140&section=footer&text=Let%27s%20Build%20Something%20Great&fontSize=26&fontColor=ffffff&fontAlignY=68&animation=twinkling" width="100%" />
 
-**Designed & Engineered by [Suvam Ghosh](https://github.com/suvam-dev)**  
+**Designed & Engineered by [Suvam Ghosh](https://github.com/suvam-dev)**
 IIT Kharagpur · Manufacturing Science & Engineering
 
 *Found this interesting? A ⭐ goes a long way.*
