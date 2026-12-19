@@ -103,7 +103,7 @@
 
 <div align="center">
 
-### ▨ GitHub Stats
+### <img src="https://cdn.simpleicons.org/github/00f0ff" width="18" height="18" alt="GitHub" /> GitHub Stats
 
 <img src="https://github-stats-extended.vercel.app/api?username=suvam-dev&show_icons=true&theme=tokyonight&bg_color=050510&title_color=00f0ff&icon_color=00f0ff&text_color=c9d1d9&border_color=00f0ff&border_radius=12&hide_border=false&include_all_commits=true&count_private=true" height="170" />
 &nbsp;&nbsp;
