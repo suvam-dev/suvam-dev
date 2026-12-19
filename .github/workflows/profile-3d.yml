@@ -15,6 +15,9 @@ jobs:
     name: generate-github-profile-3d-contrib
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: Generate Dark 3D Calendar
         uses: yoshi389111/github-profile-3d-contrib@latest
         env:
@@ -27,6 +30,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: ./profile-3d-contrib-settings-light.json
+      - name: Loop 3D bar animations
+        run: python3 scripts/loop_3d_calendar.py
       - name: Commit & Push
         run: |
           git config user.name github-actions
