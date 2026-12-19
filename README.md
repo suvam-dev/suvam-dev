@@ -107,7 +107,8 @@
 
 <img src="https://github-stats-extended.vercel.app/api?username=suvam-dev&show_icons=true&theme=tokyonight&bg_color=050510&title_color=00f0ff&icon_color=00f0ff&text_color=c9d1d9&border_color=00f0ff&border_radius=12&hide_border=false&include_all_commits=true&count_private=true" height="170" />
 &nbsp;&nbsp;
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=suvam-dev&layout=compact&theme=tokyonight&bg_color=050510&title_color=00f0ff&text_color=c9d1d9&border_color=00f0ff&border_radius=12&langs_count=8" height="170" />
+<!-- ML_EXOPLANETS is archived; remove the other repos from exclude_repo once GitHub Linguist finishes re-indexing their .gitattributes -->
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=suvam-dev&layout=compact&theme=tokyonight&bg_color=050510&title_color=00f0ff&text_color=c9d1d9&border_color=00f0ff&border_radius=12&langs_count=8&exclude_repo=ML_EXOPLANETS,ai-driven-parking-solution,Empresario-Homepage,IIT_HackBio,Churn_Zero_IITKGP,House_Price_Prediction,Bengali-Digit-Recognition" height="170" />
 
 <br/><br/>
 
