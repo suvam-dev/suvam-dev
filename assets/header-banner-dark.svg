@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Suvam Ghosh — Full Stack · Agentic AI · IIT Kharagpur">
+  <title>Suvam Ghosh — Full Stack · Agentic AI · IIT Kharagpur</title>
+  <defs>
+    <!-- Obsidian Monolith surface (#0B0D10 / #161B22) -->
+    <radialGradient id="hBgDark" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#11161d">
+        <animate attributeName="stop-color" values="#11161d;#161b22;#0f151d;#11161d" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="60%" stop-color="#0b0d10"/>
+      <stop offset="100%" stop-color="#0b0d10"/>
+    </radialGradient>
+
+    <radialGradient id="hAuraDark" cx="50%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14">
+        <animate attributeName="stop-opacity" values="0.08;0.18;0.08" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0b0d10" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="hGridDark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#e6edf3" opacity="0.14"/>
+    </pattern>
+    <radialGradient id="hGridFadeDark" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="hGridMaskDark">
+      <rect width="1200" height="220" fill="url(#hGridFadeDark)"/>
+    </mask>
+
+    <linearGradient id="hShimmerDark" x1="-400" y1="0" x2="120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e6edf3"/>
+      <stop offset="38%" stop-color="#e6edf3"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="56%" stop-color="#bae6fd"/>
+      <stop offset="68%" stop-color="#e6edf3"/>
+      <stop offset="100%" stop-color="#e6edf3"/>
+      <animate attributeName="x1" values="-400;1300;1300" keyTimes="0;0.55;1" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="120;1820;1820" keyTimes="0;0.55;1" dur="5.2s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="hBeamDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="hDivDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="hGlowDark" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="hCardDark">
+      <rect width="1200" height="220" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hCardDark)">
+    <rect width="1200" height="220" fill="url(#hBgDark)"/>
+
+    <g mask="url(#hGridMaskDark)" opacity="0.65">
+      <rect x="-28" y="-28" width="1256" height="276" fill="url(#hGridDark)">
+        <animateTransform attributeName="transform" type="translate" values="0,0;28,0" dur="14s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <ellipse cx="600" cy="108" rx="430" ry="102" fill="url(#hAuraDark)">
+      <animate attributeName="rx" values="380;460;380" dur="7s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Left subtle agentic constellation -->
+    <g stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1" fill="none">
+      <line x1="78" y1="56" x2="152" y2="104"/>
+      <line x1="152" y1="104" x2="110" y2="168"/>
+      <line x1="152" y1="104" x2="232" y2="86"/>
+      <line x1="232" y1="86" x2="212" y2="158"/>
+      <line x1="110" y1="168" x2="212" y2="158"/>
+      <line x1="152" y1="104" x2="232" y2="86" stroke="#38bdf8" stroke-opacity="0.5" stroke-dasharray="10 70">
+        <animate attributeName="stroke-dashoffset" values="80;0" dur="3.4s" repeatCount="indefinite"/>
+      </line>
+      <line x1="110" y1="168" x2="212" y2="158" stroke="#38bdf8" stroke-opacity="0.4" stroke-dasharray="8 82">
+        <animate attributeName="stroke-dashoffset" values="0;90" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <g fill="#38bdf8" filter="url(#hGlowDark)">
+      <circle cx="78" cy="56" r="2.2" opacity="0.4"><animate attributeName="opacity" values="0.25;0.85;0.25" dur="4.6s" begin="0s" repeatCount="indefinite"/></circle>
+      <circle cx="152" cy="104" r="2.9" opacity="0.6"><animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.8s" begin="0.8s" repeatCount="indefinite"/></circle>
+      <circle cx="110" cy="168" r="2" opacity="0.35"><animate attributeName="opacity" values="0.2;0.75;0.2" dur="5s" begin="1.4s" repeatCount="indefinite"/></circle>
+      <circle cx="232" cy="86" r="2.4" opacity="0.45"><animate attributeName="opacity" values="0.25;0.85;0.25" dur="4.2s" begin="0.4s" repeatCount="indefinite"/></circle>
+      <circle cx="212" cy="158" r="2.1" opacity="0.35"><animate attributeName="opacity" values="0.2;0.7;0.2" dur="4.8s" begin="2s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Right subtle agentic constellation -->
+    <g stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1" fill="none">
+      <line x1="968" y1="84" x2="1048" y2="114"/>
+      <line x1="1048" y1="114" x2="1122" y2="60"/>
+      <line x1="1048" y1="114" x2="1090" y2="168"/>
+      <line x1="968" y1="84" x2="990" y2="158"/>
+      <line x1="990" y1="158" x2="1090" y2="168"/>
+      <line x1="968" y1="84" x2="1048" y2="114" stroke="#38bdf8" stroke-opacity="0.5" stroke-dasharray="10 74">
+        <animate attributeName="stroke-dashoffset" values="0;84" dur="3.8s" repeatCount="indefinite"/>
+      </line>
+      <line x1="1048" y1="114" x2="1122" y2="60" stroke="#38bdf8" stroke-opacity="0.4" stroke-dasharray="8 80">
+        <animate attributeName="stroke-dashoffset" values="88;0" dur="4.4s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <g fill="#38bdf8" filter="url(#hGlowDark)">
+      <circle cx="968" cy="84" r="2.3" opacity="0.45"><animate attributeName="opacity" values="0.25;0.85;0.25" dur="4.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+      <circle cx="1048" cy="114" r="2.9" opacity="0.6"><animate attributeName="opacity" values="0.35;0.95;0.35" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></circle>
+      <circle cx="1122" cy="60" r="2.2" opacity="0.4"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="5.2s" begin="0.2s" repeatCount="indefinite"/></circle>
+      <circle cx="990" cy="158" r="2" opacity="0.35"><animate attributeName="opacity" values="0.2;0.75;0.2" dur="4.7s" begin="1.7s" repeatCount="indefinite"/></circle>
+      <circle cx="1090" cy="168" r="2.2" opacity="0.4"><animate attributeName="opacity" values="0.25;0.8;0.25" dur="4.1s" begin="0.9s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <text x="600" y="114"
+          text-anchor="middle"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="78"
+          font-weight="700"
+          letter-spacing="-1.6"
+          fill="url(#hShimmerDark)">Suvam Ghosh</text>
+
+    <rect x="420" y="133" width="360" height="1.2" fill="url(#hDivDark)" opacity="0.75">
+      <animate attributeName="width" values="260;440;260" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="470;380;470" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.35;0.85;0.35" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="600" y="168"
+          text-anchor="middle"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="25"
+          font-weight="500"
+          letter-spacing="-0.1"
+          fill="#8b949e">
+      <tspan>Full Stack</tspan>
+      <tspan fill="#38bdf8" dx="8" dy="0">·<animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" begin="0s" repeatCount="indefinite"/></tspan>
+      <tspan dx="8" dy="0">Agentic AI</tspan>
+      <tspan fill="#38bdf8" dx="8" dy="0">·<animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" begin="1.3s" repeatCount="indefinite"/></tspan>
+      <tspan dx="8" dy="0">IIT Kharagpur</tspan>
+    </text>
+
+    <rect x="-320" y="0" width="320" height="2" fill="url(#hBeamDark)">
+      <animate attributeName="x" values="-320;1200;1200" keyTimes="0;0.75;1" dur="5.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1200" y="218" width="320" height="2" fill="url(#hBeamDark)">
+      <animate attributeName="x" values="1200;-320;-320" keyTimes="0;0.75;1" dur="5.6s" begin="1.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="0.5" y="0.5" width="1199" height="219" rx="8" fill="none" stroke="#21262d"/>
+  </g>
+</svg>
