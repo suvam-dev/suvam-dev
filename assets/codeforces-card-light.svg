@@ -39,10 +39,10 @@
   </g>
   <g class="row" style="animation-delay:0.42s">
     <text x="20" y="146" class="label">Problems Solved</text>
-    <text x="235" y="146" class="val" text-anchor="end">27</text>
+    <text x="235" y="146" class="val" text-anchor="end">32</text>
   </g>
   <g class="row" style="animation-delay:0.50s">
     <text x="20" y="170" class="label">Submissions</text>
-    <text x="235" y="170" class="val" text-anchor="end">43</text>
+    <text x="235" y="170" class="val" text-anchor="end">49</text>
   </g>
 </svg>
